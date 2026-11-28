@@ -1,4 +1,8 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
 <title>돈 빌려주던 사람의 쉬운 경매 가이드</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="처음이어도 낙찰받는 경매. 부동산PF 대출을 하던 부동산쟁이가 돈 빌려주는 쪽의 눈으로 풀어 쓴 쉬운 경매 가이드.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -57,8 +61,8 @@ main{min-width:0;padding-block:0 120px;padding-left:max(16px,env(safe-area-inset
 .col{max-width:720px;margin:0 auto}
 @media (max-width:900px){
   .shell{grid-template-columns:minmax(0,1fr)}
-  nav.toc{position:fixed;z-index:25;top:calc(env(safe-area-inset-top,0px) + 52px);left:0;bottom:0;width:min(86vw,340px);height:auto;background:var(--bg);transform:translateX(-102%);transition:transform .2s;box-shadow:0 0 40px rgba(0,0,0,.25);padding-left:max(16px,env(safe-area-inset-left,0px))}
-  nav.toc.open{transform:none}
+  nav.toc{position:fixed;z-index:25;top:calc(env(safe-area-inset-top,0px) + 52px);left:0;bottom:0;width:min(86vw,340px);height:auto;background:var(--bg);transform:translateX(-102%);transition:transform .2s;box-shadow:none;padding-left:max(16px,env(safe-area-inset-left,0px))}
+  nav.toc.open{transform:none;box-shadow:0 0 40px rgba(0,0,0,.25)}
 }
 @media (min-width:901px){.bar-top .menu{display:none}}
 /* hero */
@@ -215,6 +219,7 @@ header.chap .cn{opacity:1;font-size:80px;line-height:.9}
 .hero .cc.g{opacity:.35;text-decoration:line-through}
 .hero .cl{border-top:2.5px dashed #f03a2e;margin:12px -24px 4px;position:relative}
 .hero .cl b{position:absolute;right:24px;top:-12px;background:#f03a2e;color:#fff;font-size:12px;padding:2px 10px;border-radius:20px}
+/* mobile-read */@media (max-width:600px){body{font-size:17.5px;line-height:1.8}.box{font-size:16px}table{font-size:15px}.card ul,.card p{font-size:15px}}
 </style>
 
 <div class="bar-top">
