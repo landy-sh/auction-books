@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부동산쟁이의 경매 책장</title>
+<meta name="description" content="돈 빌려주던 사람이 쓴 무료 경매 책 두 권. 웹으로 바로 읽거나 PDF로 받으세요.">
+<meta property="og:title" content="부동산쟁이의 경매 책장 · 무료 경매 책 두 권">
+<meta property="og:description" content="1권 쉬운 경매 가이드 · 2권 경매 리스크 바이블. 웹으로 바로 읽거나 PDF로 받으세요.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{--ink:#17191f;--red:#f03a2e;--soft:#f3f4f7;--sub:#6a6f7a;--bg:#ffffff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IBM Plex Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:var(--bg);color:var(--ink);font-synthesis:none;word-break:keep-all;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:28px 16px 64px}
+.k{display:inline-block;background:var(--red);color:#fff;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px}
+h1{font-family:'Black Han Sans',sans-serif;font-weight:400;font-size:clamp(30px,7vw,44px);line-height:1.15;margin:14px 0 8px}
+.lead{color:var(--sub);font-size:15.5px;margin-bottom:24px}
+.books{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:620px){.books{grid-template-columns:1fr}}
+.book{border-radius:22px;padding:22px 20px 20px;color:#fff;display:flex;flex-direction:column;min-height:300px}
+.book.b1{background:var(--ink)}
+.book.b2{background:var(--red)}
+.book .v{font-size:12px;font-weight:700;opacity:.85}
+.book h2{font-family:'Black Han Sans',sans-serif;font-weight:400;font-size:27px;line-height:1.2;margin:8px 0 10px}
+.book.b1 h2 em{font-style:normal;color:var(--red)}
+.book.b2 h2 em{font-style:normal;color:var(--ink)}
+.book p{font-size:14px;opacity:.9;margin-bottom:14px}
+.book ul{list-style:none;font-size:13.5px;margin-bottom:18px;opacity:.95}
+.book li{padding:3px 0}
+.book li::before{content:"· ";font-weight:700}
+.btns{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:14.5px;text-decoration:none;border-radius:999px;padding:11px 18px;min-height:44px}
+.b1 .btn.main{background:var(--red);color:#fff}
+.b2 .btn.main{background:var(--ink);color:#fff}
+.btn.sub{background:rgba(255,255,255,.14);color:#fff}
+.order{margin:18px 0 0;background:var(--soft);border-radius:18px;padding:16px 18px;font-size:14px;color:var(--ink)}
+.order b{color:var(--red)}
+.ask{margin-top:26px;border-top:2px dashed var(--red);padding-top:20px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.ask p{font-size:14.5px;color:var(--sub);flex:1;min-width:220px}
+.ask p b{color:var(--ink)}
+.ask .btn{background:var(--red);color:#fff}
+.by{margin-top:30px;font-size:12.5px;color:var(--sub);line-height:1.7}
+.by b{font-family:'Black Han Sans',sans-serif;font-weight:400;font-size:18px;color:var(--ink);display:block}
+footer{margin-top:22px;font-size:11.5px;color:#9aa0aa}
+a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="k">무료 · 웹으로 바로 읽기</span>
+  <h1>돈 빌려주던 사람의<br>경매 책 두 권</h1>
+  <p class="lead">부동산PF 대출을 하던 부동산쟁이가, 돈 빌려주는 쪽의 눈으로 경매를 풀었습니다. 아는 건 다 넣었습니다. 처음이면 1권부터 읽으세요.</p>
+
+  <div class="books">
+    <section class="book b1" aria-label="1권">
+      <span class="v">1권 · 입문</span>
+      <h2>돈 빌려주던 사람의<br><em>쉬운 경매</em> 가이드</h2>
+      <p>처음이어도 낙찰받는 경매. 커트라인 하나로 권리분석을 끝내고, 의견서 한 장으로 입찰·보류·패스를 정합니다.</p>
+      <ul><li>44개 장, 장마다 숙제 두 개</li><li>한 장으로 보는 마인드맵</li><li>의견서 양식과 체크리스트</li></ul>
+      <div class="btns"><a class="btn main" href="guide.html">웹으로 읽기</a><a class="btn sub" href="pdf/easy-auction-guide.pdf" download>PDF 받기</a></div>
+    </section>
+    <section class="book b2" aria-label="2권">
+      <span class="v">2권 · 심화</span>
+      <h2>돈 빌려주던 사람의<br><em>경매 리스크</em> 바이블</h2>
+      <p>원금이 날아가는 함정 스무 개. 날씨 네 가지로 나누고, 100점 점수표로 거릅니다.</p>
+      <ul><li>함정 번호 지도와 판례</li><li>가상 사례 네 건</li><li>AI 점검 프롬프트</li></ul>
+      <div class="btns"><a class="btn main" href="risk-bible.html">웹으로 읽기</a><a class="btn sub" href="pdf/auction-risk-bible.pdf" download>PDF 받기</a></div>
+    </section>
+  </div>
+
+  <div class="order"><b>읽는 순서</b> 처음이면 1권으로 첫 낙찰까지 가는 길을 익히고, 입찰할 물건이 생기면 2권으로 함정을 거르세요.</div>
+
+  <div class="ask">
+    <p><b>다 읽었는데도 불안하면,</b> 그때 편하게 물어보세요. 막힌 화면 그대로 보내 주시면 같이 보겠습니다.</p>
+    <a class="btn" href="https://open.kakao.com/o/sZxLajSi" target="_blank" rel="noopener">오픈톡으로 물어보기</a>
+  </div>
+
+  <div class="by"><b>부동산쟁이</b>부동산학, 도시계획학 전공<br>전 부동산신탁회사 부동산PF사업 담당<br>전 금융지주사 IB 기업금융 및 투자금융</div>
+  <footer>기준일 2026년 11월. 이 책은 교육·참고용이며 투자 권유나 법률·세무 자문이 아닙니다.</footer>
+</div>
+</body>
+</html>
