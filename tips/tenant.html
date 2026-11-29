@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>임차인 대항력 판정기 · 부동산쟁이 경매 꿀팁</title>
+<meta name="description" content="맛집 대기 줄에서 순서표를 먼저 뽑은 사람이 먼저 들어갑니다. 날짜 몇 개만 넣으면 이 임차인이 내 편인지, 내가 보증금을 떠안는지, 최우선변제를 받는지 바로 나옵니다.">
+<meta property="og:title" content="임차인 대항력 판정기 · 부동산쟁이 경매 꿀팁">
+<meta property="og:description" content="맛집 대기 줄에서 순서표를 먼저 뽑은 사람이 먼저 들어갑니다. 날짜 몇 개만 넣으면 이 임차인이 내 편인지, 내가 보증금을 떠안는지, 최우선변제를 받는지 바로 나옵니다.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#17191f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="tips.css?v=1">
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a class="logo" href="./">부동산쟁이 <span>꿀팁 자료실</span></a><a href="./">← 자료실 목차</a></nav>
+<header class="hero"><span class="no">꿀팁 07</span><h1>임차인의 순서표는<br><em>전입 다음 날 0시</em></h1><p>맛집 대기 줄에서 순서표를 먼저 뽑은 사람이 먼저 들어갑니다. 날짜 몇 개만 넣으면 이 임차인이 내 편인지, 내가 보증금을 떠안는지, 최우선변제를 받는지 바로 나옵니다.</p><div class="meta"><span>날짜만 넣기</span><span>최우선변제 기준일 자동</span><span>떠안을 돈</span></div><div class="big" aria-hidden="true">0시</div></header>
+<section class="sec">
+<h2><span class="n">01</span>임차인이 가진 힘 두 가지</h2>
+<div class="grid">
+<div class="box ink"><h3>대항력</h3><p>"보증금 돌려주기 전엔 못 나가요." 새 주인(나)에게도 버틸 수 있는 힘. <b class="r">집에 살고(인도) + 전입신고</b>를 하면 <b>다음 날 0시</b>에 생깁니다.</p></div>
+<div class="box red"><h3>우선변제권</h3><p>"경매 판 돈에서 제 순서에 받을게요." 배당 줄에 서는 힘. <b>대항력 요건 + 확정일자</b>가 있고, 기한 안에 <b>배당요구</b>를 해야 합니다.</p></div>
+</div>
+<p>대항력이 있으면 나에게 문제고, 우선변제권이 있으면 법원 배당에서 해결될 수 있습니다. 둘 다 있으면 <b>배당으로 다 받는지</b>가 관건입니다.</p>
+</section>
+
+<div class="card">
+<h3>날짜 넣기</h3>
+<div class="grid">
+<div class="f"><label for="cut">커트라인 접수일</label><div class="in"><input id="cut" type="date" data-keep value="2020-08-21"></div><span class="hint">등기부에서 가장 빠른 (근)저당·(가)압류 등의 접수일</span></div>
+<div class="f"><label for="mv">임차인 전입일</label><div class="in"><input id="mv" type="date" data-keep value="2019-05-10"></div></div>
+<div class="f"><label for="fx">확정일자</label><div class="in"><input id="fx" type="date" data-keep value="2021-03-02"></div><span class="hint">없으면 비워 두세요</span></div>
+<div class="f"><label>배당요구 (종기 안에)</label><div class="seg" data-seg="req"><button data-v="y" aria-pressed="true">했다</button><button data-v="n">안 했다</button></div></div>
+<div class="f"><label for="dep">보증금</label><div class="in"><input id="dep" data-keep data-money value="10,000"><span class="u">만 원</span></div></div>
+<div class="f"><label for="reg">지역</label><div class="in"><select id="reg" data-keep><option value="0">서울</option><option value="1" selected>과밀억제권역 (세종·용인·화성·김포 포함)</option><option value="2">광역시 등 (안산·광주·파주·이천·평택 포함)</option><option value="3">그 밖의 지역</option></select></div><span class="hint">시기마다 포함 도시가 조금씩 달랐습니다</span></div>
+</div>
+<p class="muted" style="margin-top:10px">처음 들어 있는 숫자는 1권 사례 해부 ②와 같은 유형의 가상 예시입니다(선순위 임차인 1억, 확정일자가 은행보다 늦음).</p>
+</div>
+
+<div class="res" aria-live="polite">
+<div class="lab">판정</div>
+<div class="num" id="o-h" style="font-size:30px">-</div>
+<div class="kpis">
+<div class="kpi"><div class="l">대항력 생긴 때</div><div class="v" id="o-a">-</div></div>
+<div class="kpi"><div class="l">배당 줄 서는 날</div><div class="v" id="o-p">-</div></div>
+<div class="kpi"><div class="l">최우선변제</div><div class="v" id="o-s">-</div></div>
+</div>
+<div class="verdict" id="o-v"></div>
+</div>
+
+<section class="sec">
+<h2><span class="n">02</span>최우선변제 금액은 '그때' 기준</h2>
+<p>버스 요금이 올라도 작년에 산 정기권은 작년 가격입니다. 최우선변제 금액도 <b>오늘이 아니라 커트라인(선순위 담보) 날짜</b>의 기준을 씁니다. 그래서 오래된 근저당이 커트라인이면 금액이 훨씬 작아집니다.</p>
+<div class="tw"><table id="hist"><thead><tr><th>담보 설정일</th><th>서울</th><th>과밀억제권역</th><th>광역시 등</th><th>그 밖</th></tr></thead><tbody></tbody></table></div>
+<p class="muted">칸 안 숫자는 "보증금 이하일 때 / 먼저 받는 금액"(만 원). 집값(배당할 돈)의 절반까지만 먼저 받습니다. 기준일 2026년 11월, 법 개정 시 바뀝니다.</p>
+<div class="box"><h3>수상한 임차인 신호</h3><ul>
+<li>경매 개시 직전에 전입했거나, 집주인 가족인데 임차인이라고 신고</li>
+<li>보증금이 시세에 비해 터무니없이 높거나 낮음</li>
+<li>확정일자가 전입보다 한참 늦고, 대출이 나간 직후에 계약</li>
+<li>현황조사서에 "점유 관계 미상", "임차인 여부 불분명"</li>
+</ul><p class="muted">이런 신호가 있으면 혼자 판단하지 마세요. 진짜인지 가짜인지는 서류만으로 가려지지 않을 때가 많습니다.</p></div>
+</section>
+<div class="oneline"><small>한 줄 요약</small>전입이 커트라인보다 하루라도 빠르면 대항력. 대항력 있는데 배당을 다 못 받으면, 남은 보증금은 내 돈입니다.</div>
+<div class="next"><a class="book" href="../guide.html#ch-7"><span><small>더 자세히는 1권</small>7장 집에 사는 사람은 누구 편이에요?</span></a><a class="book" href="../guide.html#ch-10"><span><small>1권</small>10장 진짜 임차인 vs 수상한 임차인</span></a><a class="book" href="../risk-bible.html#ch-5"><span><small>2권</small>5장 이미 한 번 쓴 쿠폰</span></a><a class="book" href="../risk-bible.html#ch-10"><span><small>2권</small>10장 최우선변제는 그때 기준입니다</span></a><a class="talk" href="https://open.kakao.com/o/sW2g85Yi" target="_blank" rel="noopener"><span><small>다 퍼드렸는데도 불안하고 힘들면</small>오픈톡으로 <b>편하게</b> 물어보기</span></a></div>
+<footer class="foot"><b>부동산쟁이</b>부동산학, 도시계획학 전공 · 전 부동산신탁회사 PF개발사업 · 전 금융지주사 IB 기업·투자금융 · 현 스마트경매 팀장<br>기준일 2026년 11월. 교육·참고용 자료이며 투자 권유나 법률·세무 자문이 아닙니다. 세율·대출·법 기준은 바뀌니 입찰 전에 공식 자료로 다시 확인하세요. 입력한 숫자는 이 기기에만 저장되고 어디로도 보내지지 않습니다.</footer>
+</div>
+<script src="tips.js?v=1"></script>
+<script>
+(function(){
+var H=[['2010-07-26',[[7500,2500],[6500,2200],[5500,1900],[4000,1400]]],
+['2014-01-01',[[9500,3200],[8000,2700],[6000,2000],[4500,1500]]],
+['2016-03-31',[[10000,3400],[8000,2700],[6000,2000],[5000,1700]]],
+['2018-09-18',[[11000,3700],[10000,3400],[6000,2000],[5000,1700]]],
+['2021-05-11',[[15000,5000],[13000,4300],[7000,2300],[6000,2000]]],
+['2023-02-21',[[16500,5500],[14500,4800],[8500,2800],[7500,2500]]]];
+var gReq;
+function d(s){ if(!s) return null; var x=new Date(s+'T00:00:00'); return isNaN(x)?null:x; }
+function fmt(x){ return x? x.getFullYear()+'.'+String(x.getMonth()+1).padStart(2,'0')+'.'+String(x.getDate()).padStart(2,'0') : '-'; }
+function next(x){ var y=new Date(x); y.setDate(y.getDate()+1); return y; }
+function calc(){
+  var cut=d(document.getElementById('cut').value), mv=d(document.getElementById('mv').value), fx=d(document.getElementById('fx').value);
+  var dep=T.num('dep'), reg=parseInt(document.getElementById('reg').value,10), req=gReq()==='y';
+  var oh=document.getElementById('o-h'), v=document.getElementById('o-v');
+  if(!cut||!mv){ oh.textContent='날짜를 넣어 주세요'; return; }
+  var a=next(mv);
+  // 전입 다음 날 0시가 커트라인 접수일보다 앞서야 대항력 → 전입일 < 커트라인 접수일
+  var has = mv.getTime() < cut.getTime();
+  document.getElementById('o-a').textContent=fmt(a)+' 0시';
+  var pr=null; if(fx && req){ pr = fx>a?fx:a; }
+  document.getElementById('o-p').textContent=pr?fmt(pr):(req?'확정일자 없음':'배당요구 안 함');
+  var row=H[0][1]; H.forEach(function(h){ if(cut>=d(h[0])) row=h[1]; }); var lim=row[reg];
+  var small = req && dep<=lim[0], sp = small?Math.min(dep,lim[1]):0;
+  document.getElementById('o-s').textContent= small? T.man(sp,{won:false})+' 먼저' : '대상 아님';
+  var cls,msg,head;
+  if(!has){ cls='go'; head='대항력 없음: 내 편'; msg='전입일('+fmt(mv)+')이 커트라인('+fmt(cut)+')보다 빠르지 않습니다. 낙찰로 임대차가 끝나고 <b>보증금을 떠안지 않습니다.</b> 배당은 법원이 순서대로 해 주고, 나는 이사 협의 기간과 비용만 준비합니다.'+(mv.getTime()===cut.getTime()?' (같은 날 전입은 다음 날 0시에야 힘이 생겨서 은행에 집니다.)':''); }
+  else if(!req || !fx){ cls='stop'; head='대항력 있음 + 배당 못 받음'; msg='커트라인보다 먼저 들어왔는데 '+(!req?'배당요구를 안 했습니다':'확정일자가 없습니다')+'. 법원 배당에서 받을 길이 '+(small?'최우선변제 '+T.man(sp)+' 말고는 ':'')+'없으니, <b>보증금 약 '+T.man(dep-sp)+'을 내가 돌려줘야 합니다.</b> 이 돈을 최대 입찰가에서 다 빼야 합니다.'; }
+  else { cls='hold'; head='대항력 있음 + 배당 줄에 섬'; msg='배당 줄에는 섰습니다. 줄 서는 날은 '+fmt(pr)+'(확정일자와 전입 다음 날 중 늦은 날). 이 날짜가 커트라인보다 '+(pr<cut?'빠르니 은행보다 앞에 섭니다. 그래도 경매 비용·세금 등이 먼저 빠지니 <b>다 받는지</b> 배당표로 확인하세요.':'늦어서 <b>은행 뒤</b>에 섭니다. 은행이 먼저 가져가고 남는 돈으로 받으니, 못 받는 금액이 생기기 쉽습니다.')+' 못 받는 돈은 내가 떠안습니다.'; }
+  oh.textContent=head; v.className='verdict '+cls; v.innerHTML=msg+(cls!=='go'?' <a href="dividend.html"><b>꿀팁 08 배당표 계산기 →</b></a>':'');
+  var tb=document.querySelector('#hist tbody'); tb.innerHTML='';
+  H.forEach(function(h,i){ var tr=document.createElement('tr'); if(h[1]===row) tr.className='me';
+    tr.innerHTML='<td>'+h[0].replace(/-/g,'.')+' ~'+(h[1]===row?' ★':'')+'</td>'+h[1].map(function(c){return '<td>'+c[0].toLocaleString()+' / '+c[1].toLocaleString()+'</td>';}).join(''); tb.appendChild(tr); });
+}
+document.addEventListener('DOMContentLoaded', function(){ gReq=T.seg('req',calc); T.keepInputs(calc); calc(); });
+})();
+</script>
+</body>
+</html>

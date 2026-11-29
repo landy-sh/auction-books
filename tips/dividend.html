@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>배당표 계산기 · 부동산쟁이 경매 꿀팁</title>
+<meta name="description" content="피자 한 판을 여러 명이 나눌 때 먼저 줄 선 사람부터 조각을 가져갑니다. 권리 몇 줄만 넣으면 누가 얼마를 받고, 대항력 있는 임차인이 못 받은 돈을 내가 얼마나 떠안는지 나옵니다.">
+<meta property="og:title" content="배당표 계산기 · 부동산쟁이 경매 꿀팁">
+<meta property="og:description" content="피자 한 판을 여러 명이 나눌 때 먼저 줄 선 사람부터 조각을 가져갑니다. 권리 몇 줄만 넣으면 누가 얼마를 받고, 대항력 있는 임차인이 못 받은 돈을 내가 얼마나 떠안는지 나옵니다.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#17191f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="tips.css?v=1">
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a class="logo" href="./">부동산쟁이 <span>꿀팁 자료실</span></a><a href="./">← 자료실 목차</a></nav>
+<header class="hero"><span class="no">꿀팁 08</span><h1>경매로 판 돈,<br><em>누가 먼저</em> 가져가요?</h1><p>피자 한 판을 여러 명이 나눌 때 먼저 줄 선 사람부터 조각을 가져갑니다. 권리 몇 줄만 넣으면 누가 얼마를 받고, 대항력 있는 임차인이 못 받은 돈을 내가 얼마나 떠안는지 나옵니다.</p><div class="meta"><span>순서대로 자동 배분</span><span>떠안을 돈</span><span>입찰가별 실제 값</span></div><div class="big" aria-hidden="true">피자</div></header>
+<section class="sec">
+<h2><span class="n">01</span>배당 줄 서는 순서</h2>
+<div class="tw"><table class="plain"><thead><tr><th>순서</th><th>누구</th><th>쉬운 말</th></tr></thead><tbody>
+<tr><td><b>0</b></td><td>경매 비용</td><td>법원이 경매를 진행한 비용. 무조건 먼저 빠짐</td></tr>
+<tr><td><b>1</b></td><td>소액임차인 최우선변제, 최종 3개월 임금 등</td><td>날짜 상관없이 맨 앞. 집값 절반까지만</td></tr>
+<tr><td><b>2</b></td><td>당해세</td><td>그 집 자체에 매긴 세금 (재산세 등)</td></tr>
+<tr><td><b>3</b></td><td>날짜순: 근저당, 전세권, 확정일자 임차인, 세금(법정기일)</td><td>먼저 줄 선 순서대로</td></tr>
+<tr><td><b>4</b></td><td>가압류 등 일반 채권</td><td>남은 돈을 금액 비율로 나눔</td></tr>
+</tbody></table></div>
+<p class="muted">실제 배당은 가압류 안분, 세금 법정기일, 임금채권 등으로 훨씬 복잡합니다. 이 계산기는 "떠안을 돈이 생기나"를 보는 감 잡기용으로 날짜순 단순 배분을 씁니다.</p>
+</section>
+
+<div class="card">
+<h3>① 배당할 돈</h3>
+<div class="grid">
+<div class="f"><label for="bid">낙찰가 (내 입찰가)</label><div class="in"><input id="bid" data-keep data-money value="25,000"><span class="u">만 원</span></div></div>
+<div class="f"><label for="fee">경매 비용</label><div class="in"><input id="fee" data-keep data-money value="300"><span class="u">만 원</span></div><span class="hint">모르면 수백만 원으로 잡으세요</span></div>
+<div class="f"><label for="top">최우선변제·임금 (맨 앞)</label><div class="in"><input id="top" data-keep data-money value="0"><span class="u">만 원</span></div><span class="hint"><a href="tenant.html">꿀팁 07</a>에서 확인한 금액</span></div>
+<div class="f"><label for="tax">당해세</label><div class="in"><input id="tax" data-keep data-money value="0"><span class="u">만 원</span></div></div>
+</div>
+</div>
+<div class="card">
+<h3>② 날짜순 줄 서는 사람들</h3>
+<p class="muted">날짜는 근저당은 접수일, 임차인은 확정일자와 전입 다음 날 중 늦은 날, 세금은 법정기일. 대항력 있는 임차인은 '대항력'에 체크.</p>
+<div id="rows"></div>
+<div class="btns"><button class="btn ink" id="add" type="button">+ 한 줄 더</button><button class="btn ghost" data-reset type="button">예시로 되돌리기</button></div>
+</div>
+
+<div class="res" aria-live="polite">
+<div class="lab">내가 떠안을 돈</div>
+<div class="num" id="o-take">-</div>
+<div class="sub" id="o-real"></div>
+</div>
+<div class="tw"><table id="out"><thead><tr><th>순서</th><th>누구</th><th>달라는 돈</th><th>받는 돈</th><th>못 받는 돈</th></tr></thead><tbody></tbody></table></div>
+
+<section class="sec">
+<h2><span class="n">02</span>입찰가를 올려도 값이 같은 구간</h2>
+<p>대항력 있는 임차인이 있으면 이상한 일이 생깁니다. 내가 더 써도, 그만큼 임차인이 배당을 더 받고 내가 떠안을 돈은 줄어듭니다. <b>실제로 치르는 값(낙찰가 + 떠안을 돈)은 그대로</b>입니다. 이 구간에서는 입찰가가 아니라 실제 값으로 판단해야 합니다.</p>
+<div class="tw"><table id="sweep"><thead><tr><th>낙찰가</th><th>떠안을 돈</th><th>실제로 치르는 값</th></tr></thead><tbody></tbody></table></div>
+<div class="verdict hold" id="o-sw"></div>
+</section>
+<div class="oneline"><small>한 줄 요약</small>대항력 있는 임차인이 배당에서 못 받는 돈은 내 돈입니다. 입찰가가 아니라 "낙찰가 + 떠안을 돈"으로 판단합니다.</div>
+<div class="next"><a class="book" href="../guide.html#ch-8"><span><small>더 자세히는 1권</small>8장 경매로 판 돈은 누가 먼저 가져가요?</span></a><a class="book" href="../risk-bible.html#ch-9"><span><small>배당 순서 전체는 2권</small>9장 피자 순서표, 여덟 칸 버전</span></a><a class="book" href="../risk-bible.html#ch-11"><span><small>세금은 2권</small>11장 세금이 앞줄로 끼어드는 날</span></a><a class="talk" href="https://open.kakao.com/o/sW2g85Yi" target="_blank" rel="noopener"><span><small>다 퍼드렸는데도 불안하고 힘들면</small>오픈톡으로 <b>편하게</b> 물어보기</span></a></div>
+<footer class="foot"><b>부동산쟁이</b>부동산학, 도시계획학 전공 · 전 부동산신탁회사 PF개발사업 · 전 금융지주사 IB 기업·투자금융 · 현 스마트경매 팀장<br>기준일 2026년 11월. 교육·참고용 자료이며 투자 권유나 법률·세무 자문이 아닙니다. 세율·대출·법 기준은 바뀌니 입찰 전에 공식 자료로 다시 확인하세요. 입력한 숫자는 이 기기에만 저장되고 어디로도 보내지지 않습니다.</footer>
+</div>
+<script src="tips.js?v=1"></script>
+<script>
+(function(){
+var DEF=[{n:'B은행 근저당',d:'2020-08-21',a:'21,000',t:false},{n:'임차인 (확정일자)',d:'2021-03-02',a:'10,000',t:true},{n:'카드사 가압류',d:'2022-06-10',a:'1,500',t:false}];
+function rows(){ var st=T.load(); return st.rows||DEF; }
+function saveRows(r){ var st=T.load(); st.rows=r; T.save(st); }
+function draw(){
+  var box=document.getElementById('rows'); box.innerHTML='';
+  rows().forEach(function(r,i){
+    var d=document.createElement('div'); d.className='drow';
+    d.innerHTML='<div class="f"><label>누구</label><div class="in"><input data-i="'+i+'" data-k="n" value="'+r.n+'"></div></div>'
+     +'<div class="f"><label>날짜</label><div class="in"><input type="date" data-i="'+i+'" data-k="d" value="'+r.d+'"></div></div>'
+     +'<div class="f"><label>금액(만 원)</label><div class="in"><input data-money data-i="'+i+'" data-k="a" value="'+r.a+'"></div></div>'
+     +'<div style="display:flex;gap:8px;align-items:center;padding-bottom:10px"><label style="font-size:13px;font-weight:700;display:flex;gap:4px;align-items:center"><input type="checkbox" data-i="'+i+'" data-k="t"'+(r.t?' checked':'')+' style="width:20px;height:20px;accent-color:var(--red)">대항력</label><button type="button" data-del="'+i+'" class="btn ghost" style="min-height:36px;padding:6px 12px" aria-label="이 줄 지우기">×</button></div>';
+    box.appendChild(d);
+  });
+  T.$$('#rows input').forEach(function(el){ el.addEventListener('input',function(){ var r=rows(); r[el.dataset.i][el.dataset.k]= el.type==='checkbox'?el.checked:el.value; saveRows(r); calc(); }); el.addEventListener('change',function(){ var r=rows(); r[el.dataset.i][el.dataset.k]= el.type==='checkbox'?el.checked:el.value; saveRows(r); calc(); }); });
+  T.$$('[data-del]').forEach(function(b){ b.onclick=function(){ var r=rows(); r.splice(+b.dataset.del,1); saveRows(r); draw(); calc(); }; });
+  T.commaInputs();
+}
+function run(bid){
+  var fee=T.num('fee'), top=Math.min(T.num('top'), bid/2), tax=T.num('tax');
+  var left=Math.max(0,bid), res=[];
+  [['0','경매 비용',fee],['1','최우선변제·임금',top],['2','당해세',tax]].forEach(function(x){ if(!x[2]) return; var g=Math.min(left,x[2]); left-=g; res.push([x[0],x[1],x[2],g,x[2]-g,false]); });
+  var rs=rows().map(function(r){ return {n:r.n,d:r.d,a:parseFloat(String(r.a).replace(/,/g,''))||0,t:!!r.t}; }).sort(function(a,b){ return a.d<b.d?-1:a.d>b.d?1:0; });
+  rs.forEach(function(r,i){ var g=Math.min(left,r.a); left-=g; res.push(['3-'+(i+1),r.n+' ('+r.d.replace(/-/g,'.')+')',r.a,g,r.a-g,r.t]); });
+  var take=res.filter(function(x){return x[5];}).reduce(function(s,x){return s+x[4];},0);
+  return {res:res,take:take,left:left};
+}
+function calc(){
+  var bid=T.num('bid'), o=run(bid);
+  var tb=document.querySelector('#out tbody'); tb.innerHTML='';
+  o.res.forEach(function(x){ var tr=document.createElement('tr'); if(x[5]&&x[4]>0) tr.className='me';
+    tr.innerHTML='<td>'+x[0]+'</td><td>'+x[1]+(x[5]?' <span class="badge stop">대항력</span>':'')+'</td><td>'+T.man(x[2],{won:false})+'</td><td>'+T.man(x[3],{won:false})+'</td><td class="'+(x[4]>0?'neg':'')+'">'+(x[4]>0?T.man(x[4],{won:false}):'0')+'</td>'; tb.appendChild(tr); });
+  if(o.left>0){ var tr=document.createElement('tr'); tr.innerHTML='<td>끝</td><td>남는 돈 (전 소유자에게)</td><td></td><td>'+T.man(o.left,{won:false})+'</td><td></td>'; tb.appendChild(tr); }
+  document.getElementById('o-take').innerHTML= o.take>0? '<em>'+T.man(o.take)+'</em>' : '0원';
+  document.getElementById('o-real').textContent='실제로 치르는 값 = 낙찰가 '+T.man(bid)+' + 떠안을 돈 '+T.man(o.take)+' = '+T.man(bid+o.take);
+  var sw=document.querySelector('#sweep tbody'); sw.innerHTML='';
+  var lo=Math.max(1000, Math.round(bid*0.8/500)*500), flatA=null, flatB=null, prev=null;
+  for(var b=lo;b<=bid*1.25;b+=500){ var x=run(b), real=b+x.take; var tr=document.createElement('tr'); if(b===Math.round(bid/500)*500) tr.className='me';
+    tr.innerHTML='<td>'+T.man(b,{won:false})+'</td><td class="'+(x.take>0?'neg':'')+'">'+T.man(x.take,{won:false})+'</td><td><b>'+T.man(real,{won:false})+'</b></td>'; sw.appendChild(tr);
+    if(x.take>0){ if(flatA===null) flatA=b; flatB=b; } }
+  var v=document.getElementById('o-sw');
+  if(flatA!==null){ v.style.display=''; v.innerHTML='이 표에서는 낙찰가 '+T.man(flatA)+'~'+T.man(flatB)+' 사이에서 내가 떠안는 돈이 생깁니다. 이 구간에선 얼마를 쓰든 실제 값이 비슷하니, <b>실제 값이 급매 시세보다 충분히 낮은지</b>만 보세요. 안 낮으면 패스입니다.'; }
+  else { v.style.display='none'; }
+}
+document.addEventListener('DOMContentLoaded', function(){
+  document.getElementById('add').onclick=function(){ var r=rows(); r.push({n:'',d:'',a:'0',t:false}); saveRows(r); draw(); };
+  T.keepInputs(calc); draw(); calc();
+});
+})();
+</script>
+</body>
+</html>

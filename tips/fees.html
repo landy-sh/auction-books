@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>밀린 관리비 판정기 · 부동산쟁이 경매 꿀팁</title>
+<meta name="description" content="전 주인이 안 낸 관리비 중 내가 이어받는 건 모두가 같이 쓴 공용 부분 원금뿐입니다. 고지서 숫자를 나눠 넣으면 낼 돈과 안 낼 돈이 갈립니다.">
+<meta property="og:title" content="밀린 관리비 판정기 · 부동산쟁이 경매 꿀팁">
+<meta property="og:description" content="전 주인이 안 낸 관리비 중 내가 이어받는 건 모두가 같이 쓴 공용 부분 원금뿐입니다. 고지서 숫자를 나눠 넣으면 낼 돈과 안 낼 돈이 갈립니다.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#17191f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="tips.css?v=1">
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a class="logo" href="./">부동산쟁이 <span>꿀팁 자료실</span></a><a href="./">← 자료실 목차</a></nav>
+<header class="hero"><span class="no">꿀팁 09</span><h1>밀린 관리비,<br><em>다 내지 않습니다</em></h1><p>전 주인이 안 낸 관리비 중 내가 이어받는 건 모두가 같이 쓴 공용 부분 원금뿐입니다. 고지서 숫자를 나눠 넣으면 낼 돈과 안 낼 돈이 갈립니다.</p><div class="meta"><span>공용·전용 나누기</span><span>연체료 빼기</span><span>3년 한도</span></div><div class="big" aria-hidden="true">관리비</div></header>
+<section class="sec">
+<h2><span class="n">01</span>세 가지 판례가 기준입니다</h2>
+<div class="grid">
+<div class="box ink"><h3>공용 부분은 이어받음</h3><p>경비, 청소, 승강기, 공용 전기처럼 모두가 같이 쓴 것. 낙찰자가 이어받습니다. <span class="muted" style="color:#c7cad1">(대법원 2001다8677)</span></p></div>
+<div class="box"><h3>연체료는 안 받음</h3><p>공용 부분이라도 밀려서 붙은 연체료는 낙찰자에게 넘어오지 않습니다. <span class="muted">(대법원 2004다3598)</span></p></div>
+<div class="box"><h3>3년 넘은 건 시효</h3><p>관리비는 3년이 지나면 시효로 사라지는 짧은 채권입니다. 오래된 몫은 따져 볼 여지가 있습니다. <span class="muted">(대법원 2005다65821)</span></p></div>
+<div class="box red"><h3>세대 사용료는 내 몫 아님</h3><p>그 집 혼자 쓴 전기, 수도, 가스. 한전·수도사업소에 낙찰로 사용자가 바뀌었다고 알리고 정리합니다.</p></div>
+</div>
+<p class="muted">판례는 사건번호로 대법원 종합법률정보에서 원문을 볼 수 있습니다. 관리단과 소송 중이거나 가압류가 걸려 있으면 시효 계산이 달라질 수 있습니다.</p>
+</section>
+
+<div class="card">
+<h3>고지서 나눠 넣기</h3>
+<p class="muted">관리사무소에 "공용과 전용을 나눈 미납 내역서"를 달라고 하면 됩니다. 아파트는 K-apt(공동주택관리정보시스템)에서 단지 평균 관리비를 보고 대략 짐작할 수도 있습니다.</p>
+<div class="grid">
+<div class="f"><label for="c">공용 부분 원금</label><div class="in"><input id="c" data-keep data-money value="220"><span class="u">만 원</span></div><span class="hint">일반관리비, 경비·청소, 승강기, 공용 전기·수도, 장기수선충당금 등</span></div>
+<div class="f"><label for="p">세대 사용료 (전용)</label><div class="in"><input id="p" data-keep data-money value="90"><span class="u">만 원</span></div><span class="hint">세대 전기, 수도, 가스, 난방</span></div>
+<div class="f"><label for="l">연체료</label><div class="in"><input id="l" data-keep data-money value="40"><span class="u">만 원</span></div></div>
+<div class="f"><label for="m">밀린 기간</label><div class="in"><input id="m" data-keep value="18"><span class="u">개월</span></div></div>
+</div>
+</div>
+<div class="res" aria-live="polite">
+<div class="lab">내가 낼 가능성이 큰 돈</div>
+<div class="num" id="o-pay">-</div>
+<div class="sub" id="o-sub"></div>
+<div class="kpis">
+<div class="kpi"><div class="l">고지서 합계</div><div class="v" id="o-all">-</div></div>
+<div class="kpi"><div class="l">안 내도 되는 돈</div><div class="v" id="o-no">-</div></div>
+<div class="kpi"><div class="l">숨은 비용에 넣을 돈</div><div class="v" id="o-in">-</div></div>
+</div>
+</div>
+
+<section class="sec">
+<h2><span class="n">02</span>관리사무소에서 이렇게 말합니다</h2>
+<p>싸우러 가는 게 아니라 정리하러 갑니다. 관리사무소도 받을 돈을 받고 싶을 뿐이고, 앞으로 몇 년을 볼 사이입니다.</p>
+<div class="box"><h3>입찰 전 (전화)</h3><p>"○동 ○호 경매 입찰을 생각하고 있어서요. 밀린 관리비가 있는지, 있으면 공용과 전용이 대략 얼마씩인지 알 수 있을까요?" 알려 주지 않는 곳도 많습니다. 그러면 단지 평균으로 넉넉히 잡습니다.</p></div>
+<div class="box"><h3>낙찰 후 (방문)</h3><ol>
+<li>"낙찰받은 ○호 새 소유자입니다. 공용과 전용을 나눈 미납 내역서를 받을 수 있을까요?"</li>
+<li>"공용 부분 원금은 제가 정리하겠습니다. 연체료와 세대 사용료는 판례상 제 몫이 아니라서 빼 주셨으면 합니다."</li>
+<li>"영수증에 공용 관리비 원금이라고 적어 주세요."</li>
+</ol></div>
+<div class="box red"><h3>영수증은 꼭 챙기세요</h3><p>낙찰자가 이어받아 낸 공용 관리비를 집 산 비용(필요경비)으로 인정한 판례가 있습니다(대법원 2012두28285). 팔 때 양도세에서 빠질 수 있으니 내역서와 영수증을 보관하고, 신고할 때 세무사와 확인하세요.</p></div>
+<div class="pf"><span class="t">부동산PF 노트</span><br>PF 실사에서는 "숨은 채무"를 따로 한 줄로 뽑았습니다. 장부에 없는데 나중에 튀어나오는 돈이 사업을 흔들기 때문입니다. 경매의 숨은 채무 1순위가 밀린 관리비입니다. 금액은 작아도, 모르고 들어가면 첫 달 계획이 다 틀어집니다.</div>
+</section>
+<div class="oneline"><small>한 줄 요약</small>공용 원금만 내 몫, 연체료와 세대 사용료는 아님. 내역서를 나눠 받고, 영수증은 양도세 때까지 보관합니다.</div>
+<div class="next"><a class="book" href="../guide.html#ch-29"><span><small>더 자세히는 1권</small>29장 이사비와 관리비, 어디까지 내가 내나요?</span></a><a class="book" href="../guide.html#ch-13"><span><small>1권</small>13장 집값 말고 숨은 비용 다 세기</span></a><a class="talk" href="https://open.kakao.com/o/sW2g85Yi" target="_blank" rel="noopener"><span><small>다 퍼드렸는데도 불안하고 힘들면</small>오픈톡으로 <b>편하게</b> 물어보기</span></a></div>
+<footer class="foot"><b>부동산쟁이</b>부동산학, 도시계획학 전공 · 전 부동산신탁회사 PF개발사업 · 전 금융지주사 IB 기업·투자금융 · 현 스마트경매 팀장<br>기준일 2026년 11월. 교육·참고용 자료이며 투자 권유나 법률·세무 자문이 아닙니다. 세율·대출·법 기준은 바뀌니 입찰 전에 공식 자료로 다시 확인하세요. 입력한 숫자는 이 기기에만 저장되고 어디로도 보내지지 않습니다.</footer>
+</div>
+<script src="tips.js?v=1"></script>
+<script>
+(function(){
+function calc(){
+  var c=T.num('c'), p=T.num('p'), l=T.num('l'), m=T.num('m');
+  var pay=c, note='';
+  if(m>36){ pay=c*36/m; note=' 밀린 기간이 '+m+'개월이라 3년 넘은 몫(약 '+T.man(c-pay)+')은 시효를 다퉈 볼 수 있습니다. 확정은 아니니 숨은 비용에는 전액을 넣어 두세요.'; }
+  document.getElementById('o-pay').textContent=T.man(pay);
+  document.getElementById('o-sub').textContent='공용 부분 원금'+(m>36?' (최근 3년 몫)':'')+'.'+note;
+  document.getElementById('o-all').textContent=T.man(c+p+l);
+  document.getElementById('o-no').textContent=T.man(p+l+(c-pay));
+  document.getElementById('o-in').textContent=T.man(Math.ceil(c*1.1/10)*10)+' (+10% 여유)';
+}
+document.addEventListener('DOMContentLoaded', function(){ T.keepInputs(calc); calc(); });
+})();
+</script>
+</body>
+</html>
