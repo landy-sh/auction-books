@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>경매 용어 사전 · 부동산쟁이 경매 꿀팁</title>
+<meta name="description" content="서류에서 막히는 단어를 검색하면 한 줄 쉬운 말과 1권 몇 장에 나오는지가 뜹니다. 단어 52개.">
+<meta property="og:title" content="경매 용어 사전 · 부동산쟁이 경매 꿀팁">
+<meta property="og:description" content="서류에서 막히는 단어를 검색하면 한 줄 쉬운 말과 1권 몇 장에 나오는지가 뜹니다. 단어 52개.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#17191f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="tips.css?v=1">
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a class="logo" href="./">부동산쟁이 <span>꿀팁 자료실</span></a><a href="./">← 자료실 목차</a></nav>
+<header class="hero"><span class="no">꿀팁 05</span><h1>낯선 단어는<br><em>처음 한 번만</em> 낯섭니다</h1><p>서류에서 막히는 단어를 검색하면 한 줄 쉬운 말과 1권 몇 장에 나오는지가 뜹니다. 단어 52개.</p><div class="meta"><span>검색</span><span>한 줄 쉬운 말</span><span>1권 장 연결</span></div><div class="big" aria-hidden="true">가나다</div></header>
+<section class="sec">
+<div class="in" style="margin:6px 0 10px"><input id="q" placeholder="예: 대항력, 유찰, 방빼기" aria-label="용어 검색" autofocus></div>
+<div class="seg" data-seg="c"><button data-v="all" aria-pressed="true">전체</button><button data-v="절차">절차</button><button data-v="권리">권리</button><button data-v="돈">돈</button><button data-v="서류">서류</button></div>
+<div id="list" style="margin-top:12px"></div>
+<p class="muted" id="none"></p>
+</section>
+<div class="oneline"><small>한 줄 요약</small>단어를 외우지 말고, 막힐 때마다 찾으세요. 세 번 찾으면 외워집니다.</div>
+<div class="next"><a class="book" href="../guide.html#ch-D"><span><small>1권 부록</small>부록 D 용어 사전</span></a><a class="talk" href="https://open.kakao.com/o/sW2g85Yi" target="_blank" rel="noopener"><span><small>다 퍼드렸는데도 불안하고 힘들면</small>오픈톡으로 <b>편하게</b> 물어보기</span></a></div>
+<footer class="foot"><b>부동산쟁이</b>부동산학, 도시계획학 전공 · 전 부동산신탁회사 PF개발사업 · 전 금융지주사 IB 기업·투자금융 · 현 스마트경매 팀장<br>기준일 2026년 11월. 교육·참고용 자료이며 투자 권유나 법률·세무 자문이 아닙니다. 세율·대출·법 기준은 바뀌니 입찰 전에 공식 자료로 다시 확인하세요. 입력한 숫자는 이 기기에만 저장되고 어디로도 보내지지 않습니다.</footer>
+</div>
+<script src="tips.js?v=1"></script>
+<script>
+(function(){
+var W=[
+['감정가','돈','법원이 감정평가사에게 매기게 한 가격. 정가표가 아니라 참고값','11'],
+['최저가 (최저매각가격)','절차','이번 회차에 이 값 밑으로는 못 쓰는 바닥 가격','2'],
+['유찰','절차','아무도 입찰하지 않아 다음 회차로 넘어가는 것. 보통 20~30%씩 내려감','2'],
+['낙찰','절차','가장 높은 값을 쓴 사람이 사는 사람으로 정해지는 것','2'],
+['패찰','절차','떨어지는 것. 보증금은 그 자리에서 돌려받음','26'],
+['매각기일','절차','입찰하는 날','2'],
+['매각허가결정','절차','낙찰 약 1주 뒤 법원이 "이 사람에게 팔아도 된다"고 정하는 것','27'],
+['즉시항고','절차','매각허가결정에 대한 이의. 결정 후 1주 안','27'],
+['대금지급기한','절차','잔금 마감일. 넘기면 보증금을 잃을 수 있음','27'],
+['재매각','절차','앞 낙찰자가 잔금을 안 내서 다시 나온 경매. 보증금이 높을 수 있음','25'],
+['차순위매수신고','절차','1등이 잔금을 안 내면 나에게 팔아 달라고 미리 신고하는 것','25'],
+['공동입찰','절차','여럿이 지분을 나눠 함께 입찰하는 것','25'],
+['대리입찰','절차','다른 사람이 대신 입찰. 위임장과 인감증명서가 필요','25'],
+['취하·변경·정지','절차','사건이 없어지거나 날짜가 바뀌거나 멈추는 것. 입찰 당일 아침에도 확인','2'],
+['인도명령','절차','집을 넘겨 달라는 법원 명령. 잔금 후 6개월 안에 신청','27'],
+['공매','절차','세금 체납 등으로 캠코(온비드)에서 파는 것. 인도명령 제도가 없음','1'],
+['말소기준권리 (커트라인)','권리','이 권리와 그 아래는 낙찰로 지워지는 기준선','6'],
+['근저당권','권리','은행이 돈을 빌려주며 집에 걸어 둔 담보. 커트라인 후보 1순위','6'],
+['채권최고액','권리','근저당에 적힌 최대 금액. 보통 실제 대출의 120% 안팎','11'],
+['가압류','권리','"재산 빼돌리지 마" 하고 미리 묶어 두는 것. 커트라인 후보','6'],
+['압류','권리','세금 등으로 국가가 묶어 두는 것. 커트라인 후보','6'],
+['가처분','권리','"이 집 건드리지 마" 표시. 커트라인보다 앞이면 위험','9'],
+['가등기','권리','나중에 소유권을 가져갈 자리를 맡아 두는 것. 커트라인보다 앞이면 위험','9'],
+['전세권','권리','등기부에 올라간 전세. 선순위면 배당요구 여부가 중요','6'],
+['대항력','권리','임차인이 새 주인에게 "보증금 받기 전엔 못 나가요"라고 할 수 있는 힘. 전입 다음 날 0시','7'],
+['우선변제권','권리','임차인이 배당 줄에 서는 힘. 확정일자 + 배당요구','7'],
+['확정일자','권리','계약서에 받는 날짜 도장. 배당 순서표','7'],
+['전입신고','권리','주민센터에 "여기 살아요" 신고. 대항력의 시작','7'],
+['배당요구','권리','"저도 경매 판 돈에서 받을게요" 신청. 마감일(종기) 안에 해야 함','8'],
+['배당요구종기','권리','배당요구 마감일','8'],
+['최우선변제','권리','소액 임차인이 날짜 상관없이 맨 먼저 받는 일정 금액','8'],
+['소액임차인','권리','보증금이 기준 이하라 최우선변제를 받는 임차인. 기준은 커트라인 날짜 기준','8'],
+['임차권등기','권리','이사 가는 임차인이 권리를 남겨 두려고 등기하는 것','10'],
+['유치권','권리','공사비 등을 못 받은 사람이 집을 붙잡고 버티는 권리. 초보는 패스','9'],
+['법정지상권','권리','땅과 건물 주인이 달라질 때 건물이 땅을 쓸 수 있는 권리','9'],
+['대위변제','권리','남이 빚을 대신 갚아 커트라인이 바뀌는 것','9'],
+['배당','돈','경매로 판 돈을 채권자에게 순서대로 나눠 주는 것','8'],
+['당해세','돈','그 집 자체에 매긴 세금. 배당 앞줄','8'],
+['입찰보증금','돈','입찰할 때 내는 돈. 보통 최저가의 10%','25'],
+['낙찰가율','돈','낙찰가 ÷ 감정가','12'],
+['시세 대비율','돈','낙찰가 ÷ 그때 급매 시세. 낙찰가율보다 정직한 숫자','12'],
+['안전마진','돈','시세와 내 총투입의 차이. 시장이 흔들려도 버틸 쿠션','14'],
+['숨은 비용','돈','낙찰가 말고 나가는 돈. 취득세, 법무사, 이사비, 관리비, 수리비, 예비비','13'],
+['Exit 가격 (본전 가격)','돈','이 값 밑으로 팔리면 손해가 시작되는 선','18'],
+['경락잔금대출','돈','낙찰받은 집을 담보로 잔금을 빌리는 대출','15'],
+['LTV','돈','집값 대비 대출 비율','15'],
+['DSR','돈','연소득 대비 1년 원리금 비율. 은행 40%','15'],
+['방빼기','돈','은행이 최우선변제금만큼 대출에서 미리 빼는 것','15'],
+['유입','돈','경매를 신청한 채권자 쪽이 직접 낙찰받는 것. 낙찰가율 평균에서 뺌','12'],
+['등기부등본','서류','집의 이력서. 갑구(주인), 을구(빚)','6'],
+['매각물건명세서','서류','법원이 정리한 물건 설명서. 비고란이 핵심','3'],
+['현황조사서','서류','집행관이 현장에 가서 누가 사는지 적은 보고서','3']
+];
+var gC;
+function draw(){
+  var q=document.getElementById('q').value.trim().toLowerCase(), c=gC(), box=document.getElementById('list'); box.innerHTML=''; var n=0;
+  W.forEach(function(w){ if(c!=='all'&&w[1]!==c) return; if(q&&(w[0]+w[2]).toLowerCase().indexOf(q)<0) return; n++;
+    var d=document.createElement('div'); d.style.cssText='border-bottom:1px solid var(--line);padding:12px 2px';
+    d.innerHTML='<div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline"><b style="font-size:16.5px">'+w[0]+'</b><a href="../guide.html#ch-'+w[3]+'" style="font-size:12.5px;color:var(--red);font-weight:700;text-decoration:none;white-space:nowrap">1권 '+w[3]+'장 →</a></div><div style="font-size:14.5px;color:var(--ink2);margin-top:2px">'+w[2]+'</div>';
+    box.appendChild(d); });
+  document.getElementById('none').textContent=n?'':'없는 단어입니다. 오픈톡에 물어보시면 다음 업데이트에 넣겠습니다.';
+}
+document.addEventListener('DOMContentLoaded', function(){ gC=T.seg('c',draw); document.getElementById('q').addEventListener('input',draw); draw(); });
+})();
+</script>
+</body>
+</html>

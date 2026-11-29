@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>낙찰 후 날짜 계산기 · 부동산쟁이 경매 꿀팁</title>
+<meta name="description" content="이사 날짜가 잡히면 할 일이 줄줄이 생기죠. 낙찰도 같습니다. 매각기일만 넣으면 놓치면 안 되는 날이 순서대로 나오고, 휴대폰 캘린더에 한 번에 넣을 수 있습니다.">
+<meta property="og:title" content="낙찰 후 날짜 계산기 · 부동산쟁이 경매 꿀팁">
+<meta property="og:description" content="이사 날짜가 잡히면 할 일이 줄줄이 생기죠. 낙찰도 같습니다. 매각기일만 넣으면 놓치면 안 되는 날이 순서대로 나오고, 휴대폰 캘린더에 한 번에 넣을 수 있습니다.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#17191f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="tips.css?v=1">
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a class="logo" href="./">부동산쟁이 <span>꿀팁 자료실</span></a><a href="./">← 자료실 목차</a></nav>
+<header class="hero"><span class="no">꿀팁 15</span><h1>낙찰 날짜 하나로<br><em>달력</em>이 채워집니다</h1><p>이사 날짜가 잡히면 할 일이 줄줄이 생기죠. 낙찰도 같습니다. 매각기일만 넣으면 놓치면 안 되는 날이 순서대로 나오고, 휴대폰 캘린더에 한 번에 넣을 수 있습니다.</p><div class="meta"><span>날짜 자동 계산</span><span>캘린더 파일 받기</span><span>기한 놓침 방지</span></div><div class="big" aria-hidden="true">D+</div></header>
+<div class="card">
+<div class="grid">
+<div class="f"><label for="d0">매각기일 (낙찰받은 날)</label><div class="in"><input id="d0" type="date" data-keep></div></div>
+<div class="f"><label for="pay">잔금 낼 날 (정해지면)</label><div class="in"><input id="pay" type="date" data-keep></div><span class="hint">비워 두면 낙찰 후 약 45일로 짐작합니다. 대금지급기한 통지서가 오면 그 날짜로 바꾸세요</span></div>
+</div>
+<div class="btns"><button class="btn ink" id="ics" type="button">휴대폰 캘린더에 넣기 (.ics)</button><button class="btn ghost" data-print type="button">인쇄</button></div>
+</div>
+<section class="sec">
+<div id="tl"></div>
+<div class="box red"><h3>날짜는 짐작입니다</h3><p>법원마다, 사건마다 다릅니다. 매각허가결정, 확정, 대금지급기한은 법원경매정보 사건 화면의 "기일내역"과 우편으로 오는 통지서가 기준입니다. 이 계산기는 놓치지 않게 미리 적어 두는 용도입니다.</p></div>
+<div class="box"><h3>점유자와의 이사 협의는</h3><p>상황마다 너무 달라서 이 자료실에는 넣지 않았습니다. 막히면 혼자 끌어안지 말고 편하게 물어보세요. 전화로 같이 정리해 드립니다.</p></div>
+</section>
+<div class="oneline"><small>한 줄 요약</small>낙찰 다음 날 할 일은 하나, 이 달력을 캘린더에 넣는 것입니다.</div>
+<div class="next"><a class="book" href="../guide.html#ch-27"><span><small>더 자세히는 1권</small>27장 낙찰 후 첫 30일 달력</span></a><a class="book" href="../risk-bible.html#ch-25"><span><small>2권</small>25장 180일 달력: 놓치면 길이 막히는 날들</span></a><a class="talk" href="https://open.kakao.com/o/sW2g85Yi" target="_blank" rel="noopener"><span><small>다 퍼드렸는데도 불안하고 힘들면</small>오픈톡으로 <b>편하게</b> 물어보기</span></a></div>
+<footer class="foot"><b>부동산쟁이</b>부동산학, 도시계획학 전공 · 전 부동산신탁회사 PF개발사업 · 전 금융지주사 IB 기업·투자금융 · 현 스마트경매 팀장<br>기준일 2026년 11월. 교육·참고용 자료이며 투자 권유나 법률·세무 자문이 아닙니다. 세율·대출·법 기준은 바뀌니 입찰 전에 공식 자료로 다시 확인하세요. 입력한 숫자는 이 기기에만 저장되고 어디로도 보내지지 않습니다.</footer>
+</div>
+<script src="tips.js?v=1"></script>
+<script>
+(function(){
+function d(s){ if(!s) return null; var x=new Date(s+'T00:00:00'); return isNaN(x)?null:x; }
+function add(x,n){ var y=new Date(x); y.setDate(y.getDate()+n); return y; }
+function addM(x,n){ var y=new Date(x); y.setMonth(y.getMonth()+n); return y; }
+function f(x){ var w='일월화수목금토'[x.getDay()]; return x.getFullYear()+'.'+(x.getMonth()+1)+'.'+x.getDate()+' ('+w+')'; }
+var ev=[];
+function calc(){
+  var el0=document.getElementById('d0');
+  if(!el0.value){ var t=new Date(); el0.value=t.toISOString().slice(0,10); }
+  var d0=d(el0.value), p=d(document.getElementById('pay').value), guess=!p; if(!p) p=add(d0,45);
+  ev=[
+   [d0,'낙찰','입찰보증금 영수증 보관. 대출상담사 2~3곳에 바로 연락해 한도와 실행 날짜 확인',''],
+   [add(d0,1),'관리사무소·현장','밀린 관리비 공용·전용 내역 요청 (꿀팁 09). 점유자 연락처 확인','fees.html'],
+   [add(d0,7),'매각허가결정 (약 1주)','사건 화면에서 결정 났는지 확인',''],
+   [add(d0,14),'허가 확정 (다시 1주)','이의(즉시항고)가 없으면 확정. 곧 대금지급기한 통지가 옴',''],
+   [add(p,-14),'대출 서류 마감','은행 서류 제출. 잔금 날 실행되는지 날짜 못 박기','my-money.html'],
+   [p,'잔금'+(guess?' (짐작)':''),'잔금 납부와 소유권 이전 등기(법무사). 이날이 취득일, 양도세 보유 기간의 시작',''],
+   [p,'인도명령 신청','잔금과 같은 날 신청하는 게 기본. 늦어도 6개월 안',''],
+   [add(p,7),'공과금 명의 변경','전기, 수도, 가스에 낙찰로 사용자가 바뀌었다고 알리기. 세대 사용료 정리',''],
+   [add(p,60),'취득세 신고·납부 기한','취득일부터 60일. 생애최초 감면도 이 안에 신청 (대개 법무사가 잔금 날 처리)',''],
+   [addM(p,6),'인도명령 신청 마지막 날','이 날이 지나면 인도명령을 못 씁니다. 그 전에 꼭',''],
+   [addM(p,12),'보유 1년','이 날 이후에 팔면 단기 세율이 77%에서 66%로 (주택)','after-tax.html'],
+   [addM(p,24),'보유 2년','1세대 1주택 비과세 요건(조정대상지역은 거주 2년) 확인 후 매도 가능','after-tax.html']
+  ];
+  var box=document.getElementById('tl'); box.innerHTML='';
+  ev.forEach(function(e,i){ var dd=Math.round((e[0]-d0)/86400000);
+    var c=document.createElement('div'); c.style.cssText='display:grid;grid-template-columns:92px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)';
+    c.innerHTML='<div><div style="font-family:\'Black Han Sans\';font-size:18px;color:'+(i===5||i===9?'var(--red)':'var(--ink)')+'">D+'+dd+'</div><div class="muted" style="font-size:12.5px">'+f(e[0])+'</div></div><div><b>'+e[1]+'</b><div style="font-size:14px;color:var(--ink2)">'+e[2]+(e[3]?' <a href="'+e[3]+'" class="r" style="font-weight:700;text-decoration:none">도구 →</a>':'')+'</div></div>';
+    box.appendChild(c); });
+}
+function ics(){
+  var z=function(x){ return x.getFullYear()+String(x.getMonth()+1).padStart(2,'0')+String(x.getDate()).padStart(2,'0'); };
+  var s='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//bdsj//tips//KO\r\n';
+  ev.forEach(function(e,i){ s+='BEGIN:VEVENT\r\nUID:bdsj-'+i+'-'+z(e[0])+'@tips\r\nDTSTAMP:'+z(new Date())+'T000000Z\r\nDTSTART;VALUE=DATE:'+z(e[0])+'\r\nDTEND;VALUE=DATE:'+z(add(e[0],1))+'\r\nSUMMARY:[경매] '+e[1]+'\r\nDESCRIPTION:'+e[2].replace(/,/g,'\\,')+'\r\nEND:VEVENT\r\n'; });
+  s+='END:VCALENDAR\r\n';
+  var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([s],{type:'text/calendar'})); a.download='낙찰후_달력.ics'; document.body.appendChild(a); a.click(); a.remove();
+}
+document.addEventListener('DOMContentLoaded', function(){ T.keepInputs(calc); calc(); document.getElementById('ics').onclick=ics; });
+})();
+</script>
+</body>
+</html>

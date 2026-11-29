@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>입찰 당일 체크와 금액 확인기 · 부동산쟁이 경매 꿀팁</title>
+<meta name="description" content="2억 6천을 26억으로 쓰는 사고는 실제로 일어납니다. 금액을 넣으면 한글로 읽어 주고, 입찰표 칸에 맞춰 보여 줍니다. 전날 밤 준비물부터 개찰까지 순서대로 체크하세요.">
+<meta property="og:title" content="입찰 당일 체크와 금액 확인기 · 부동산쟁이 경매 꿀팁">
+<meta property="og:description" content="2억 6천을 26억으로 쓰는 사고는 실제로 일어납니다. 금액을 넣으면 한글로 읽어 주고, 입찰표 칸에 맞춰 보여 줍니다. 전날 밤 준비물부터 개찰까지 순서대로 체크하세요.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#17191f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="tips.css?v=1">
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a class="logo" href="./">부동산쟁이 <span>꿀팁 자료실</span></a><a href="./">← 자료실 목차</a></nav>
+<header class="hero"><span class="no">꿀팁 13</span><h1>0 하나 더 쓰면<br><em>열 배</em>입니다</h1><p>2억 6천을 26억으로 쓰는 사고는 실제로 일어납니다. 금액을 넣으면 한글로 읽어 주고, 입찰표 칸에 맞춰 보여 줍니다. 전날 밤 준비물부터 개찰까지 순서대로 체크하세요.</p><div class="meta"><span>한글로 읽어 주기</span><span>입찰표 칸 미리 보기</span><span>전날·당일 체크</span></div><div class="big" aria-hidden="true">0</div></header>
+<section class="sec">
+<h2><span class="n">01</span>입찰표 금액 확인기</h2>
+<div class="card">
+<div class="grid">
+<div class="f"><label for="no">사건번호</label><div class="in"><input id="no" data-keep placeholder="2026타경 ○○○○○"></div><span class="hint">물건번호가 있으면 꼭 같이 적습니다</span></div>
+<div class="f"><label for="mn">최저가</label><div class="in"><input id="mn" data-keep data-money value="240,000,000"><span class="u">원</span></div></div>
+<div class="f"><label for="bid">내가 쓸 입찰가</label><div class="in"><input id="bid" data-keep data-money value="259,700,000"><span class="u">원</span></div></div>
+<div class="f"><label>보증금 비율</label><div class="seg" data-seg="dp"><button data-v="10" aria-pressed="true">10%</button><button data-v="20">20%</button><button data-v="30">30%</button></div></div>
+</div>
+</div>
+<div class="res" aria-live="polite">
+<div class="lab">소리 내서 읽어 보세요</div>
+<div class="num" id="kr" style="font-size:clamp(26px,7vw,36px)">-</div>
+<div class="sub" id="kr2"></div>
+<div style="overflow-x:auto;margin-top:14px"><table id="slip" style="min-width:520px;background:#fff;color:#17191f;border-radius:12px;overflow:hidden"><thead><tr></tr></thead><tbody><tr></tr></tbody></table></div>
+<div class="sub" style="margin-top:12px" id="dep"></div>
+<div class="verdict" id="warn"></div>
+</div>
+</section>
+
+<div class="prog"><div class="row"><span>준비 체크</span><span id="pg-t">0 / 0</span></div><div class="tr"><div class="fill" id="pg-f"></div></div></div>
+<section class="sec">
+<h2><span class="n">02</span>전날 밤</h2>
+<ul class="chk" id="a"></ul>
+</section>
+<section class="sec">
+<h2><span class="n">03</span>법원에서</h2>
+<ul class="chk" id="b"></ul>
+<div class="box"><h3>보통의 하루 (법원마다 다름)</h3><p>오전 10시 전후 입찰 시작 → 11시 전후 마감 → 바로 개찰. 마감 시각은 법원 게시판과 집행관 안내가 기준입니다. 늦으면 끝입니다.</p></div>
+</section>
+<section class="sec">
+<h2><span class="n">04</span>결과가 나오면</h2>
+<div class="grid">
+<div class="box"><h3>떨어졌을 때</h3><ul><li>보증금을 그 자리에서 돌려받습니다 (신분증, 영수증)</li><li>1등·2등 가격과 응찰자 수를 적어 옵니다</li><li>집에 와서 복기 (꿀팁 01 ⑪번 프롬프트)</li></ul></div>
+<div class="box red"><h3>붙었을 때</h3><ul><li>영수증(입찰보증금 영수증)을 잘 보관</li><li>약 1주 뒤 매각허가결정, 다시 1주 뒤 확정</li><li>그다음 잔금 통지. 일정은 <a href="after-win.html"><b>꿀팁 15</b></a></li></ul></div>
+</div>
+</section>
+<div class="oneline"><small>한 줄 요약</small>입찰가는 집에서 정해 오고, 법원에서는 숫자를 옮겨 적기만 합니다. 떨어진 건 원칙을 지킨 기록입니다.</div>
+<div class="next"><a class="book" href="../guide.html#ch-25"><span><small>더 자세히는 1권</small>25장 전날 밤 준비물과 당일 동선</span></a><a class="book" href="../guide.html#ch-26"><span><small>떨어진 날은 1권</small>26장 떨어진 날 하는 복기, AI와 함께</span></a><a class="talk" href="https://open.kakao.com/o/sW2g85Yi" target="_blank" rel="noopener"><span><small>다 퍼드렸는데도 불안하고 힘들면</small>오픈톡으로 <b>편하게</b> 물어보기</span></a></div>
+<footer class="foot"><b>부동산쟁이</b>부동산학, 도시계획학 전공 · 전 부동산신탁회사 PF개발사업 · 전 금융지주사 IB 기업·투자금융 · 현 스마트경매 팀장<br>기준일 2026년 11월. 교육·참고용 자료이며 투자 권유나 법률·세무 자문이 아닙니다. 세율·대출·법 기준은 바뀌니 입찰 전에 공식 자료로 다시 확인하세요. 입력한 숫자는 이 기기에만 저장되고 어디로도 보내지지 않습니다.</footer>
+</div>
+<script src="tips.js?v=1"></script>
+<script>
+(function(){
+var A=[
+['사건 진행 상태 다시 확인','법원경매정보에서 변경·연기·취하·정지가 없는지. 아침에 한 번 더'],
+['매각물건명세서 최신본','전날 기준으로 바뀐 게 없는지 (비고란, 임차인)'],
+['입찰 보증금 수표','보통 최저가의 10%. 특별매각조건이면 20~30%. 수표 한 장이 편합니다'],
+['신분증과 도장','본인이면 신분증, 도장. 대리면 위임장(인감 날인), 인감증명서'],
+['입찰가를 종이에 적어 가기','집에서 정한 한 숫자. 법원에서 바꾸지 않습니다'],
+['검정 볼펜 두 자루','수정은 안 됩니다. 틀리면 새 용지'],
+['법원 위치와 입찰 법정','몇 층 몇 호인지, 주차 가능한지. 30분 일찍 도착 계획']
+];
+var B=[
+['게시판에서 내 사건 확인','오늘 진행하는지, 물건번호'],
+['입찰표·봉투 받기','입찰표, 보증금 봉투, 큰 봉투'],
+['사건번호·물건번호 쓰기','하나라도 다르면 무효가 될 수 있습니다'],
+['입찰가 쓰기','위 확인기에서 본 칸 그대로. 0이 몇 개인지 손가락으로 짚어 가며'],
+['보증금 금액 쓰기','입찰가가 아니라 보증금 칸에 보증금'],
+['도장 찍을 곳 다 찍기','입찰표, 봉투 날인 위치'],
+['봉투 넣고 제출','수취증(영수증) 받기'],
+['개찰 지켜보기','최고가 발표. 차순위 신고할지 미리 정해 두기']
+];
+function kr(n){
+  if(!n) return '영 원';
+  var d=['','일','이','삼','사','오','육','칠','팔','구'], u=['','십','백','천'], big=['','만','억','조'], s='', g=0;
+  while(n>0){ var c=n%10000; if(c){ var t=''; for(var i=0;i<4;i++){ var x=Math.floor(c/Math.pow(10,i))%10; if(x) t=(x===1&&i>0?'':d[x])+u[i]+t; } s=t+big[g]+' '+s; } n=Math.floor(n/10000); g++; }
+  return s.trim()+' 원';
+}
+var gDp;
+function calc(){
+  var mn=T.num('mn'), bid=T.num('bid'), dp=parseFloat(gDp());
+  document.getElementById('kr').textContent=kr(bid);
+  document.getElementById('kr2').textContent=bid? '= '+T.man(Math.round(bid/10000)) : '';
+  var H=['천억','백억','십억','억','천만','백만','십만','만','천','백','십','일'], s=String(Math.round(bid)), cells=[];
+  for(var i=0;i<12;i++){ var k=s.length-(12-i); cells.push(k>=0?s[k]:''); }
+  var first=cells.findIndex(function(c){return c!=='';});
+  document.querySelector('#slip thead tr').innerHTML=H.map(function(h){return '<th style="text-align:center;padding:6px 4px;font-size:11.5px">'+h+'</th>';}).join('');
+  document.querySelector('#slip tbody tr').innerHTML=cells.map(function(c,i){return '<td style="text-align:center;font-size:20px;font-weight:700;padding:8px 4px;border-left:1px solid #e3e5ea;'+(i===first?'color:#f03a2e':'')+'">'+c+'</td>';}).join('');
+  var dep=Math.ceil(mn*dp/100);
+  document.getElementById('dep').innerHTML='보증금 칸: <b>'+dep.toLocaleString('ko-KR')+'원</b> ('+kr(dep)+') 이상. 수표 금액이 이보다 적으면 무효입니다.';
+  var w=document.getElementById('warn'), msg=[], cls='go';
+  if(bid && bid<mn){ cls='stop'; msg.push('입찰가가 최저가보다 낮아 무효입니다.'); }
+  if(bid>mn*1.6){ cls='stop'; msg.push('최저가의 '+Math.round(bid/mn*100)+'%입니다. 0을 하나 더 쓰지 않았는지 꼭 다시 보세요.'); }
+  var st; try{ st=JSON.parse(localStorage.getItem('bdsj-tips:max-bid.html')||'{}'); }catch(e){ st={}; }
+  if(st._max && bid>st._max*10000){ cls='stop'; msg.push('꿀팁 10에서 정한 최대 입찰가('+T.man(st._max)+')보다 높습니다. 집에서 정한 숫자를 넘기지 않습니다.'); }
+  if(!msg.length) msg.push('한글로 읽은 금액과 종이에 적어 온 금액이 같은지 마지막으로 확인하세요.');
+  w.className='verdict '+cls; w.innerHTML=msg.join(' ');
+}
+function mk(id, arr){ var ul=document.getElementById(id); arr.forEach(function(x,i){ var li=document.createElement('li'); li.innerHTML='<label><input type="checkbox" data-keep id="'+id+i+'"><span><span class="t">'+x[0]+'</span><span class="d">'+x[1]+'</span></span></label>'; ul.appendChild(li); }); }
+function prog(){ var all=T.$$('.chk input'), on=all.filter(function(x){return x.checked;}).length; document.getElementById('pg-t').textContent=on+' / '+all.length; document.getElementById('pg-f').style.width=(on/all.length*100)+'%'; }
+document.addEventListener('DOMContentLoaded', function(){ mk('a',A); mk('b',B); gDp=T.seg('dp',calc); T.keepInputs(function(){ calc(); prog(); }); calc(); prog(); });
+})();
+</script>
+</body>
+</html>
